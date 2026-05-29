@@ -31,6 +31,7 @@ Suggests: IlluminaHumanMethylation450kmanifest (>= 0.2.0),
 	  rmarkdown,
 	  tools
 Imports:  S4Vectors,
+	  Seqinfo,
 	  GenomeInfoDb,
 	  Biobase (>= 2.33.2),
 	  IRanges,
