@@ -6,7 +6,7 @@ importMethodsFrom(Biobase, exprs, fData,
                   pData, "pData<-",
                   sampleNames, "sampleNames<-")
 import(Biostrings, except = c(type))
-importMethodsFrom(GenomeInfoDb, seqlevels, "seqlevels<-", genome, "genome<-", seqlengths, "seqlengths<-")
+importMethodsFrom(Seqinfo, seqlevels, "seqlevels<-", genome, "genome<-", seqlengths, "seqlengths<-")
 importClassesFrom(Seqinfo, Seqinfo)
 import(GenomicRanges)
 import(SummarizedExperiment)
